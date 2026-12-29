@@ -1,6 +1,6 @@
 # File check workshop
 
-[Open the interactive lessons](https://entogo.github.io/file-check-workshop/) or open index.html locally. Thirteen browser exercises for teaching digital file literacy. No installation, sample files or network access required for the exercises.
+[Open the interactive lessons](https://entogo.github.io/file-check-workshop/) or open index.html locally. Thirteen original browser exercises and nineteen two-version comparisons for teaching digital file literacy. No installation, sample files or network access required for the exercises.
 
 - [Why identical-looking text can have different bytes](https://entogo.github.io/file-check-workshop/text-bytes/)
 - [What disappears when a screenshot is cropped?](https://entogo.github.io/file-check-workshop/image-crop/)
@@ -17,3 +17,5 @@
 - [Fit, fill or stretch an image?](https://entogo.github.io/file-check-workshop/resize-fit/)
 
 [Lesson sitemap](https://entogo.github.io/file-check-workshop/sitemap.xml)
+
+[Compare media files](https://entogo.github.io/file-check-workshop/media-comparisons/) in nineteen worked cases covering previews, photo metadata, voice recordings and PDF exports.
